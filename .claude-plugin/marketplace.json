@@ -1,0 +1,29 @@
+{
+  "name": "formularios-subastas-y-ejecucion-hipotecaria-tramite",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Subastas, ejecución hipotecaria y lanzamientos — Escritos de trámite y Comunicaciones y cartas · España (55 formularios). Para la fase de realización de bienes: ejecución hipotecaria, subasta electrónica, posturas, remate y adjudicación, cesión del remate, convenio de realización y entidad especializada, administración para pago, tercer poseedor, toma de posesión y lanzamiento de ocupantes. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "formularios-subastas-y-ejecucion-hipotecaria-tramite",
+      "source": "./",
+      "description": "Subastas, ejecución hipotecaria y lanzamientos — Escritos de trámite y Comunicaciones y cartas · España (55 formularios). Para la fase de realización de bienes: ejecución hipotecaria, subasta electrónica, posturas, remate y adjudicación, cesión del remate, convenio de realización y entidad especializada, administración para pago, tercer poseedor, toma de posesión y lanzamiento de ocupantes. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "civil",
+        "ejecucion"
+      ]
+    }
+  ]
+}
